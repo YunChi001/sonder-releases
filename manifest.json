@@ -1,0 +1,20 @@
+{
+  "app": "campus_service",
+  "versionName": "1.16.0",
+  "versionCode": 17,
+  "notes": "第二轮复核：66条逐条销账，残留修复（速览/瓷砖密度、week全名、胶囊内收、扫码手动兜底），假开关/空壳/死行程全改",
+  "publishedAt": "2026-12-12T20:55:42.023715+00:00",
+  "full": {
+    "url": "https://raw.githubusercontent.com/YunChi001/sonder-releases/campus-app-updates/campus-1.16.0.apk",
+    "size": 27140096,
+    "sha256": "3b130a35ee4728f7355e346741f38fa44722979a548b42b8e844ade9beeb6ad9"
+  },
+  "patch": {
+    "url": "https://raw.githubusercontent.com/YunChi001/sonder-releases/campus-app-updates/patch-from-16.cpatch.gz",
+    "size": 3685457,
+    "sha256": "873bdb4ae70e82b7ccce17c199a7fb8c36f4ac2ae1afb91f5ccfe68d3f183f94",
+    "fromVersionCode": 16,
+    "minVersionCode": 16,
+    "fromSha256": "73d5745997db7620cb8a2070ced67bc414de70ed29acf617b1bb492c0886d10e"
+  }
+}
