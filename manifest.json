@@ -1,0 +1,22 @@
+{
+  "app": "campus_service",
+  "versionName": "1.39.0",
+  "versionCode": 40,
+  "notes": "修复边光强度为0时粗细无说明、菜单关闭窗长按另一设备被吞、关闭中返回被吞；教务待办文案判定与直连考试成绩解析多项修复",
+  "publishedAt": "2026-12-17T07:45:44.964075+00:00",
+  "full": {
+    "url": "https://raw.githubusercontent.com/YunChi001/sonder-releases/campus-app-updates/campus-1.39.0.apk",
+    "size": 28178384,
+    "sha256": "f8f8c19f7f7f3badd0fa62ff352f8ec3872d75039ca95e9389d781f7987588fd"
+  },
+  "patch": {
+    "url": "https://raw.githubusercontent.com/YunChi001/sonder-releases/campus-app-updates/patch-from-39.cpatch.gz",
+    "size": 3733577,
+    "sha256": "b47f61895b679dd45282ddeb8512df0a28ec04dfe4c28d2aa2f96b435f251ab2",
+    "fromVersionCode": 39,
+    "minVersionCode": 39,
+    "fromSha256": "749642779df76160eeaa0fde9aacfd57eea7541836ecc436341daf4fa86b161b"
+  },
+  "sigAlg": "RS256",
+  "signature": "GqPfFU0yHVYIzsBQyEZBHyUuo/AyayyWl8MuI3bs/dnnIqAvoyUuGGHKhvxEVj19aXMWTz1/ZO4dVuQ49vEFB51JwBRugdh1GDAxMLp8ulcrL8Q2WNB3kAKTg54upfRTarlMZ4S/OmJQlCebWqAosIs3xZEEk6S/kTNbC9D7nQB1S0lRPVcle7fQ+gTzND9ZoG2E7NQxNzJzXfkWaq7oO5+PaBOqrN0tvdY6W6nXjJQd6WiEzhO2WEw4pQH4Bp8tbB/TG61J3d0Mwg/6QgWbldRXi0ypArR6alx3hfaFTqmWM1VujPPXL71Ob8z/+xovUwpvEdrwRo9dvXB3z5SrnGUKqaQoanI/sNA7G8saGZl1K8LPokqOAHx58F2BZvg8AF/sQFWe1rshXzqAurpBbd5hQqnTf+1KjVkhcHIZi1fhWWQL6ZWf25kqyPGy8LC3j7jnfhhZG8p1L8DwqP5H/HQxgNEoO97rND8nrk9WmIFyTSnCJ0WlEzmYiCVValCL"
+}
